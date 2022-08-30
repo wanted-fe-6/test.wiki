@@ -21,7 +21,7 @@
 - [윤여건](https://github.com/wanted-fe-6/test/wiki/%EC%9C%A4%EC%97%AC%EA%B1%B4,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - 최홍규
 - 김정수
-- [백승전]
+- 백승전
 - 이재룡
 - 정효정
 <br/><br/>

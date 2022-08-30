@@ -18,7 +18,7 @@
 ## 코드 리뷰
 - 강민규
 - 류웅선
-- [윤여건](https://github.com/wanted-fe-6/test.wiki.git)
+- [윤여건](https://github.com/wanted-fe-6/test/wiki/%EC%9C%A4%EC%97%AC%EA%B1%B4-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - 최홍규
 - 김정수
 - 백승전

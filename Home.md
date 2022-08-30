@@ -17,7 +17,7 @@
 
 ## 코드 리뷰
 - [강민규](https://github.com/wanted-fe-6/test/wiki/%EA%B0%95%EB%AF%BC%EA%B7%9C,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
-- 류웅선
+- [류웅선](https://github.com/wanted-fe-6/test/wiki/%EB%A5%98%EC%9B%85%EC%84%A0,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - [윤여건](https://github.com/wanted-fe-6/test/wiki/%EC%9C%A4%EC%97%AC%EA%B1%B4,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - 최홍규
 - 김정수

@@ -23,7 +23,7 @@
 - 김정수
 - [백승전](https://github.com/wanted-fe-6/test/wiki/%EB%B0%B1%EC%8A%B9%EC%A0%84,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0)
 - [이재룡](https://github.com/wanted-fe-6/test/wiki/%EC%9D%B4%EC%9E%AC%EB%A3%A1,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
-- 정효정
+- [정효정](https://github.com/wanted-fe-6/test/wiki/%EC%A0%95%ED%9A%A8%EC%A0%95,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 <br/><br/>
 
 ※ 각자 새로 위키 만드셔서 코드리뷰 하신거 기입하시고 자기 이름에 링크 걸어주시면 감사하겠습니다! 

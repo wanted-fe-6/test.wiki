@@ -19,7 +19,7 @@
 - [강민규](https://github.com/wanted-fe-6/test/wiki/%EA%B0%95%EB%AF%BC%EA%B7%9C,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - [류웅선](https://github.com/wanted-fe-6/test/wiki/%EB%A5%98%EC%9B%85%EC%84%A0,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - [윤여건](https://github.com/wanted-fe-6/test/wiki/%EC%9C%A4%EC%97%AC%EA%B1%B4,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
-- 최홍규
+- [최홍규](https://github.com/wanted-fe-6/test/wiki/%EC%B5%9C%ED%99%8D%EA%B7%9C,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - [김정수](https://github.com/wanted-fe-6/test/wiki/%EA%B9%80%EC%A0%95%EC%88%98,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0)
 - [백승전](https://github.com/wanted-fe-6/test/wiki/%EB%B0%B1%EC%8A%B9%EC%A0%84,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0)
 - [이재룡](https://github.com/wanted-fe-6/test/wiki/%EC%9D%B4%EC%9E%AC%EB%A3%A1,-%EB%8F%99%EB%A3%8C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)

@@ -27,3 +27,15 @@
 <br/><br/>
 
 ※ 각자 새로 위키 만드셔서 코드리뷰 하신거 기입하시고 자기 이름에 링크 걸어주시면 감사하겠습니다! 
+
+## GitHub Repository
+※ 클릭 시 해당하는 사람의 Repository로 이동합니다.
+
+- [최홍규](https://github.com/gomgun-lab/wanted-pre-onboarding-fe)
+- [강민규](https://github.com/kagrin97/wanted-pre-onboarding-fe)
+- [정효정](https://github.com/hyo32x32/wanted-pre-onboarding-fe)
+- [백승전](https://github.com/BaikSeungJeon/wanted-pre-onboarding-fe)
+- [윤여건](https://github.com/kunnyCode/wanted-pre-onboarding-fe)
+- [류웅선](https://github.com/unsnruu/wanted-pre-onboarding-fe)
+- [이재룡](https://github.com/rusen4719/wanted-pre-onboarding-fe)
+

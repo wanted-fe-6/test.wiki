@@ -38,4 +38,4 @@
 - [윤여건](https://github.com/kunnyCode/wanted-pre-onboarding-fe)
 - [류웅선](https://github.com/unsnruu/wanted-pre-onboarding-fe)
 - [이재룡](https://github.com/rusen4719/wanted-pre-onboarding-fe)
-
+- [김정수](https://github.com/sunpl13/wanted-pre-onboarding-fe)
